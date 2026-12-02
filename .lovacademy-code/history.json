@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:33:53.174Z",
+  "updated_at": "2026-12-02T13:34:21.196Z",
   "messages": [
     {
       "role": "user",
@@ -109,6 +109,15 @@
     {
       "role": "assistant",
       "text": "Perfeito. Com a continuação e os Arts. 16º e 17º, o conteúdo do Código Penal está completo. A proposta é incluir uma área própria para **Regras** e outra para **Código Penal**, com pesquisa em cada uma e visual roxo futurista inspirado na loja.\n\nEsta conversa está em modo somente leitura, então não consigo aplicar ou publicar a alteração agora."
+    },
+    {
+      "role": "user",
+      "text": "como eu mudo ?",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "text": "Pede a alteração numa conversa com edição habilitada. Podes usar este texto:\n\n> Atualiza a página de regras com visual futurista roxo inspirado na loja da Paralela RP. Cria botões para alternar entre **Regras** e **Código Penal**, cada seção com sua própria barra de pesquisa. Inclui no Código Penal o texto e a tabela que enviei nesta conversa, preservando nomes, penas, multas e observações. Adapta o visual para desktop e mobile, mantendo boa legibilidade.\n\nEsta conversa está em modo somente leitura, então não consigo publicar a mudança por aqui."
     }
   ]
 }
