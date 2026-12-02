@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:20:29.618Z",
+  "updated_at": "2026-12-02T13:21:44.105Z",
   "messages": [
     {
       "role": "user",
@@ -37,6 +37,15 @@
     {
       "role": "assistant",
       "text": "Recebi as regras e posso usá-las como referência nas próximas perguntas. Ainda não consultei arquivos do projeto; por enquanto, tenho apenas o texto que colaste aqui."
+    },
+    {
+      "role": "user",
+      "text": "sim podes eu quero meter essas regras no site",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "text": "As regras já estão no site: a página inicial renderiza `RULE_SECTIONS` e `PENALTY_TIERS`, definidos em `src/data/rules.ts`. Não há alteração necessária.\n\nNenhuma alteração foi publicada no GitHub."
     }
   ]
 }
