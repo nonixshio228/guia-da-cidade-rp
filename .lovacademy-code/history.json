@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:19:21.872Z",
+  "updated_at": "2026-12-02T13:19:44.335Z",
   "messages": [
     {
       "role": "user",
@@ -19,6 +19,15 @@
     {
       "role": "assistant",
       "text": "Entendi — a Paralela usa uma identidade visual escura, com roxo e azul em degradê, detalhes neon e uma estética futurista. Vi também a logo e a página de doações. Quando enviares as regras, posso ajudar a adaptá-las a esse estilo."
+    },
+    {
+      "role": "user",
+      "text": "https://docs.google.com/document/d/1i3w2nkpYhNJaELw7VFU7Io8VX4wZWteX_CM_NoLaRQ0/edit?pli=1&tab=t.0\n\ndiz me se consegues ler se nao eu mando te cpoy paste",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "text": "Não consigo ler o documento por esse link aqui. Podes copiar e colar o conteúdo na conversa?"
     }
   ]
 }
