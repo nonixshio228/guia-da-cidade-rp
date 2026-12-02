@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:32:49.279Z",
+  "updated_at": "2026-12-02T13:33:16.139Z",
   "messages": [
     {
       "role": "user",
@@ -91,6 +91,15 @@
     {
       "role": "assistant",
       "text": "Recebi a continuação. Agora tenho a tabela de crimes, penas e multas completa, até **Homicídio Múltiplo**. Vou manter os nomes, valores e observações como enviaste, sem completar ou alterar o conteúdo por conta própria."
+    },
+    {
+      "role": "user",
+      "text": "+ isto Art. 16º. Os valores previstos na tabela correspondem, simultaneamente, ao valor da fiança, quando cabível, e ao valor da multa aplicável ao crime cometido, sendo o pagamento desta essencial para a liberação do preso.\nArt. 17º. Serão consideradas atenuantes: a delação de crimes cometidos por parceiros, o réu primário, a confissão, a reparação do dano causado, entre outros, ficando à interpretação do oficial.",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "text": "Incluo também os Arts. 16º e 17º, mantendo os valores da fiança e da multa e as atenuantes conforme enviaste."
     }
   ]
 }
