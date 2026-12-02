@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:30:04.886Z",
+  "updated_at": "2026-12-02T13:32:49.279Z",
   "messages": [
     {
       "role": "user",
@@ -82,6 +82,15 @@
     {
       "role": "assistant",
       "text": "Perfeito. Já tenho o contexto do projeto e vou seguir essa direção: visual futurista roxo, botões para alternar entre **Regras** e **Código Penal** e pesquisa própria em cada seção.\n\nO texto do Código Penal que enviaste termina no meio da tabela, em “ROUBO ARMADO À AMMU-NATION”. Para incluir o código completo sem inventar crimes, penas ou valores, preciso da continuação. Além disso, esta conversa está em modo somente leitura, então não posso gerar o JSON de publicação nesta resposta."
+    },
+    {
+      "role": "user",
+      "text": "Capítulo 2 - Tabela de Crimes, Penas e Multas\nArt. 15º. Aplica-se a cada crime a gravidade, o tempo-base de pena privativa de liberdade e a multa correspondente, cumulativamente, nos termos do art. 5º:\nCrime\nGravidade\nTempo\nValor\nDESACATO E/OU DESOBEDIÊNCIA\nLeve\n5 min.\nMulta: R$ 2.500,00.\nDobra-se o tempo-base em caso de ofensa grave.\nDIRIGIR SEM O DOCUMENTO PESSOAL\nLeve\n5 min.\nMulta: R$ 2.500,00.\nUSO DE MÁSCARAS EM VIA PÚBLICA\nLeve\n5 min.\nMulta: R$ 2.500,00.\nPERTURBAÇÃO DO SOSSEGO\nLeve\n5 min.\nMulta: R$ 3.000,00.\nPORTE ILEGAL DE ARMA BRANCA\nLeve\n8 min.\nMulta: R$ 5.000,00.\nPOSSE DE FERRAMENTA DE CRIME\nLeve\n8 min.\nMulta: R$ 4.000,00.\nLESÃO CORPORAL LEVE\nLeve\n10 min.\nMulta: R$ 7.500,00.\nROUBO À BARBEARIA COM OU SEM VIOLÊNCIA\nLeve\n10 min.\nMulta: R$ 10.000,00\nROUBO À LOJA DE TÊNIS COM OU SEM VIOLÊNCIA\nLeve\n10 min.\nMulta: R$ 10.000,00\nROUBO À CAIXA REGISTRADORA COM OU SEM FUGA\nLeve\n10 min.\nMulta: R$ 10.000,00\nROUBO DE CAIXA ELETRÔNICO COM OU SEM FUGA\nLeve\n10 min.\nMulta: R$ 10.000,00\nPOSSE DE DROGAS\nLeve\n10 min.\nMulta: R$ 10.000,00.\nAplicável até 5 unidades; acima disso, tipifica-se como tráfico.\nFURTO SIMPLES À CÍVIL\nLeve\n12 min.\nMulta: R$ 10.000,00.\nASSALTO À RESIDÊNCIAS\nMédio\n15 min.\nMulta: R$ 10.000,00.\nAMEAÇA E/OU INTIMIDAÇÃO\nMédio\n15 min.\nMulta: R$ 10.000,00.\nROUBO DESARMADO À CIVIL\nMédio\n15 min.\nMulta: R$ 10.000,00.\nATROPELAMENTO DE CIVIL\nMédio\n15 min.\nMulta: R$ 10.000,00.\nCORRIDA ILEGAL\nMédio\n15 min.\nMulta: R$ 10.000,00.\nOBSTRUÇÃO DA JUSTIÇA\nMédio\n15 min.\nMulta: R$ 10.000,00.\nTENTATIVA DE SUBORNO\nMédio\n15 min.\nMulta: R$ 12.000,00.\nFUGA DE ABORDAGEM POLICIAL\nMédio\n15 min.\nMulta: R$ 10.000,00.\nPORTE ILEGAL DE ARMA DE FOGO (PISTOLAS)\nMédio\n20 min.\nMulta: R$ 15.000,00.\nROUBO ARMADO À LOJA DE BEBIDAS\nMédio\n20 min.\nMulta: R$ 18.000,00\nROUBO ARMADO À LOJA DE DEPARTAMENTO\nMédio\n20 min.\nMulta: R$ 18.000,00\nROUBO ARMADO À AMMU-NATION\nMédio\n20 min.\nMulta: R$ 18.000,00\nROUBO ARMADO AO COMEDY CLUB\nMédio\n20 min.\nMulta: R$ 18.000,00\nROUBO ARMADO AO CEMITÉRIO DE AVIÕES\nMédio\n20 min.\nMulta: R$ 18.000,00\nROUBO ARMADO AO BOBCAT\nMédio\n20 min.\nMulta: R$ 18.000,00\nTRÁFICO DE DROGAS MÉDIO\nMédio\n25 min.\nMulta: R$ 18.000,00 a cada 30 unidades.\nTráfico configurado de 6 a 59 unidades.\nROUBO ARMADO AO AÇOUGUE\nMédio\n30 min.\nMulta: R$ 20.000,00.\nROUBO ARMADO À MADEREIRA\nMédio\n30 min.\nMulta: R$ 20.000,00.\nROUBO ARMADO AO GALINHEIRO\nMédio\n30 min.\nMulta: R$ 20.000.\nLESÃO CORPORAL GRAVE (COM USO DE ARMA DE FOGO)\nGrave\n35 min.\nMulta: R$ 25.000,00.\nHOMICÍDIO CULPOSO\nGrave\n40 min.\nMulta: R$ 28.000,00.\nPORTE ILEGAL DE ARMA DE FOGO (SUBMETRALHADORAS)\nGrave\n45 min.\nMulta: R$ 30.000,00.\nTRÁFICO DE DROGAS GRAVE\nGrave\n55 min.\nMulta: R$ 35.000,00.\n A partir de 60 unidades.\nPORTE ILEGAL DE ARMA DE FOGO (FUZIL)\nGrave\n65 min.\nMulta: R$ 38.000,00.\nROUBO ARMADO À JOALHERIA\nGrave\n65 min.\nMulta: R$ 40.000,00.\nROUBO ARMADO AO FLEECA\nGrave\n65 min.\nMulta: R$ 40.000,00.\nSEQUESTRO\nGrave\n70 min.\nMulta: R$ 50.000,00.\nROUBO ARMADO AO BANCO CENTRAL\nGravíssimo\n75 min.\nMulta: R$ 50.000,00.\nINTERCEPTAÇÃO DE TRANSPORTE DE PRESOS\nGravíssimo\n75 min.\nMulta: R$ 55.000,00.\nHOMICÍDIO DOLOSO (1ª VÍTIMA)\nGravíssimo\n80 min.\nMulta: R$ 55.000,00.\nHOMICÍDIO MÚLTIPLO\nGravíssimo\n90 min.\nMulta: R$ 60.000,00.",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "text": "Recebi a continuação. Agora tenho a tabela de crimes, penas e multas completa, até **Homicídio Múltiplo**. Vou manter os nomes, valores e observações como enviaste, sem completar ou alterar o conteúdo por conta própria."
     }
   ]
 }
